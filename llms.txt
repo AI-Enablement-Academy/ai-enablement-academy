@@ -13,6 +13,8 @@ Participants work on their own tasks with live coaching. The Academy teaches AI-
 - [Teaching method](https://raw.githubusercontent.com/AI-Enablement-Academy/ai-enablement-academy/main/docs/methodology.md): The build-first method, AI Capability Framework, and Impact Report.
 
 - [Public website index](https://raw.githubusercontent.com/AI-Enablement-Academy/ai-enablement-academy/main/docs/website-index.md): All public site pages grouped by topic.
+- [Plan a measurable AI pilot](https://raw.githubusercontent.com/AI-Enablement-Academy/ai-enablement-academy/main/docs/plan-an-ai-pilot.md): A worksheet for choosing a task, checking outputs, and measuring use.
+- [Academy FAQ](https://raw.githubusercontent.com/AI-Enablement-Academy/ai-enablement-academy/main/docs/faq.md): Answers on course selection, delivery, and measurement.
 
 ## Website indexes
 

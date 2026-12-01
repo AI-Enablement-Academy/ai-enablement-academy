@@ -20,6 +20,10 @@ Bring a task your team already needs to finish. We teach the method while you bu
 
 Logan Tunget built a tool for sourcing and recruiting plans. He reported cutting planning and research from three or four hours to 15 minutes. [Participant stories](https://aienablement.academy/?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=repository_readme)
 
+## Build and measure a first workflow
+
+Use the [AI pilot worksheet](docs/plan-an-ai-pilot.md) to choose a task, document the baseline, and check what changed after the build. The [Academy FAQ](docs/faq.md) covers course selection, delivery, and how teams measure results.
+
 ## Who runs the Academy
 
 Adam Kovacs and Klara Hermesz founded AI Enablement Academy. Adam built the Talent Intelligence function at AWS. Klara built global learning programs at Meta and Uber. Both teach and coach in Academy programs. [Meet the founders](https://aienablement.academy/about?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=repository_readme) · [Program delivery](https://aienablement.academy/methodology?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=repository_readme)
