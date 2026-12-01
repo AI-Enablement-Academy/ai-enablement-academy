@@ -15,6 +15,8 @@ Participants work on their own tasks with live coaching. The Academy teaches AI-
 ## Official website
 
 - [AI Enablement Academy](https://aienablement.academy/): Official website.
+- [Website llms.txt](https://aienablement.academy/llms.txt): Plain-text index maintained with the website.
+- [Website sitemap](https://aienablement.academy/sitemap.xml): Canonical public pages.
 - [Program catalog](https://aienablement.academy/programs): Current cohort offerings.
 - [Impact Sessions](https://aienablement.academy/impact-sessions): Current sessions by function.
 - [Enterprise](https://aienablement.academy/enterprise): Engagement options.
