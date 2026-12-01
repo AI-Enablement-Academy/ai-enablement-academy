@@ -106,10 +106,9 @@ Participants work on their own tasks with live coaching. The Academy teaches AI-
 - [AI Enablement Academy vs teaching yourself](https://aienablement.academy/compare/diy-self-teaching)
 - [AI Enablement Academy vs management consulting](https://aienablement.academy/compare/management-consulting)
 
-## Events and demo
+## Events
 
 - [Free live AI events](https://aienablement.academy/events)
-- [Academy demo](https://aienablement.academy/demo)
 
 ## Policies and accessibility
 

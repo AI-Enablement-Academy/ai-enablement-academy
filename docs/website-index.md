@@ -80,10 +80,9 @@ Find the current public pages for AI training, enterprise AI enablement, researc
 - [AI Enablement Academy vs teaching yourself](https://aienablement.academy/compare/diy-self-teaching?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=website_index) Pick self-teaching when you have time to assemble your own path and enjoy the hunt. Pick AI Enablement Academy when you want a sequenced path, live coaching, and a cohort that keeps the habit going.
 - [AI Enablement Academy vs management consulting](https://aienablement.academy/compare/management-consulting?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=website_index) Pick a consultancy for a large, end-to-end change program you want delivered for you. Pick AI Enablement Academy when you want your own team to build the capability and keep it.
 
-## Events and demo
+## Events
 
 - [Free live AI events](https://aienablement.academy/events?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=website_index) The founders run free webinars, meetups, and question sessions online and in person. The calendar lists upcoming dates.
-- [Academy demo](https://aienablement.academy/demo?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=website_index) The public CMS demonstration currently contains placeholder text.
 
 ## Policies and accessibility
 
