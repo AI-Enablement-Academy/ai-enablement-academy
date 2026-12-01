@@ -16,6 +16,13 @@ Participants work on their own tasks with live coaching. The Academy teaches AI-
 - [Plan a measurable AI pilot](https://raw.githubusercontent.com/AI-Enablement-Academy/ai-enablement-academy/main/docs/plan-an-ai-pilot.md): A worksheet for choosing a task, checking outputs, and measuring use.
 - [Academy FAQ](https://raw.githubusercontent.com/AI-Enablement-Academy/ai-enablement-academy/main/docs/faq.md): Answers on course selection, delivery, and measurement.
 
+- [Augmentation](https://raw.githubusercontent.com/AI-Enablement-Academy/ai-enablement-academy/main/docs/augmentation-course-details.md)
+- [Automation](https://raw.githubusercontent.com/AI-Enablement-Academy/ai-enablement-academy/main/docs/automation-course-details.md)
+- [Agentic AI Systems](https://raw.githubusercontent.com/AI-Enablement-Academy/ai-enablement-academy/main/docs/agentic-course-details.md)
+- [Leadership and champions](https://raw.githubusercontent.com/AI-Enablement-Academy/ai-enablement-academy/main/docs/ai-course-details.md)
+- [Impact Session builds](https://raw.githubusercontent.com/AI-Enablement-Academy/ai-enablement-academy/main/docs/impact-session-workshops.md)
+- [Research notes](https://raw.githubusercontent.com/AI-Enablement-Academy/ai-enablement-academy/main/docs/research-notes.md)
+
 ## Website indexes
 
 - [Website llms.txt](https://aienablement.academy/llms.txt): Plain-text index maintained with the website.
@@ -95,9 +102,9 @@ Participants work on their own tasks with live coaching. The Academy teaches AI-
 ## Compare training options
 
 - [Compare AI training options](https://aienablement.academy/compare)
-- [AI Enablement Academy vs online course librariesAI Enablement AcademyAI Enablement Academy](https://aienablement.academy/compare/online-course-libraries)
-- [AI Enablement Academy vs teaching yourselfAI Enablement AcademyAI Enablement Academy](https://aienablement.academy/compare/diy-self-teaching)
-- [AI Enablement Academy vs management consultingAI Enablement AcademyAI Enablement Academy](https://aienablement.academy/compare/management-consulting)
+- [AI Enablement Academy vs online course libraries](https://aienablement.academy/compare/online-course-libraries)
+- [AI Enablement Academy vs teaching yourself](https://aienablement.academy/compare/diy-self-teaching)
+- [AI Enablement Academy vs management consulting](https://aienablement.academy/compare/management-consulting)
 
 ## Events and demo
 

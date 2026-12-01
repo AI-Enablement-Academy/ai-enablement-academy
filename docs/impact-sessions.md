@@ -20,3 +20,5 @@ An Impact Session is a hands-on AI training session for one business function. C
 The formats are a two-hour interactive webinar, a four-hour workshop, and a six- to eight-hour hackathon. Foundations is for teams building their first AI habits. Essentials is for teams that already use AI and want a result they can reproduce. [Current formats and pricing](https://aienablement.academy/impact-sessions?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=impact_sessions_guide)
 
 [Ask which session fits your team](https://aienablement.academy/contact?kind=lna&utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=impact_sessions_guide)
+
+[Impact Session builds details](impact-session-workshops.md)

@@ -24,3 +24,5 @@ Use the [AI Capability Framework](methodology.md#ai-capability-framework) to fin
 For senior leaders, see the [AI Leadership Offsite](https://aienablement.academy/programs/ai-leadership-strategy-governance-transformation?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=program_guide). For peer-led adoption across teams, see the [AI Champions Program](https://aienablement.academy/programs/ai-champions-program?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=program_guide).
 
 For a single task in a specific function, see [Impact Sessions](impact-sessions.md). For an organization-wide rollout, see [enterprise AI enablement](enterprise.md).
+
+[Augmentation details](augmentation-course-details.md) · [Automation details](automation-course-details.md) · [Agentic AI Systems details](agentic-course-details.md) · [Leadership and champions details](ai-course-details.md)

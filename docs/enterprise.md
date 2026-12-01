@@ -15,3 +15,5 @@ The AI Champions Program helps organizations spread AI adoption through colleagu
 Advisory covers workflow design, implementation support, enterprise strategy, and fractional AI leadership. Team events include workshops, hackathons, and innovation sprints. The format depends on the problem and what you need the team to leave with. [Enterprise options](https://aienablement.academy/enterprise?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=enterprise_guide) · [Current pricing](https://aienablement.academy/pricing?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=enterprise_guide)
 
 [Discuss an enterprise engagement](https://aienablement.academy/contact?kind=lna&utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=enterprise_guide)
+
+[Leadership and champions details](ai-course-details.md)
