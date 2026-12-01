@@ -1,0 +1,29 @@
+# AI Enablement Academy
+
+> AI Enablement Academy provides hands-on AI cohort programs, Impact Sessions for business functions, and enterprise AI enablement.
+
+Participants work on their own tasks with live coaching. The Academy teaches AI-assisted work, workflow automation, and agentic systems. Use the Academy website for current offerings, pricing, and bookings.
+
+## Public Markdown guides
+
+- [Academy overview](https://raw.githubusercontent.com/AI-Enablement-Academy/academy/main/README.md): Where to start and what teams build.
+- [Cohort programs](https://raw.githubusercontent.com/AI-Enablement-Academy/academy/main/docs/programs.md): Track selection, levels, and example work.
+- [Impact Sessions](https://raw.githubusercontent.com/AI-Enablement-Academy/academy/main/docs/impact-sessions.md): Function-specific AI sessions and formats.
+- [Enterprise AI enablement](https://raw.githubusercontent.com/AI-Enablement-Academy/academy/main/docs/enterprise.md): Leadership offsite, champions program, advisory, and events.
+- [Teaching method](https://raw.githubusercontent.com/AI-Enablement-Academy/academy/main/docs/methodology.md): The build-first method, AI Capability Framework, and Impact Report.
+
+## Official website
+
+- [AI Enablement Academy](https://aienablement.academy/): Official website.
+- [Program catalog](https://aienablement.academy/programs): Current cohort offerings.
+- [Impact Sessions](https://aienablement.academy/impact-sessions): Current sessions by function.
+- [Enterprise](https://aienablement.academy/enterprise): Engagement options.
+- [Founders](https://aienablement.academy/about): Adam Kovacs and Klara Hermesz.
+- [Pricing](https://aienablement.academy/pricing): Current rates and delivery details.
+- [Contact](https://aienablement.academy/contact?kind=lna): Discuss a program or engagement.
+
+## Open tools
+
+- [Agentic Marketplace](https://github.com/AI-Enablement-Academy/agentic-marketplace): Open agent skills for recruiting, assistant building, and AI use-case discovery.
+- [Data Quality Studio](https://github.com/AI-Enablement-Academy/data-quality-studio): Data quality and readiness diagnostics.
+- [Classification Bench](https://github.com/AI-Enablement-Academy/classification-bench): Classification experiments and offline scoring.
