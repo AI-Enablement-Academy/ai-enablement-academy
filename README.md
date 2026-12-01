@@ -18,7 +18,7 @@ Bring a task from your backlog. We'll help you build a workflow, a custom assist
 
 Bring a task your team already needs to finish. We teach the method while you build with your team's tools, then review the result together. The work gives you something to use again and a way to judge whether it improved the task. [Build-first method and AI Capability Framework](docs/methodology.md)
 
-Logan Tunget built a tool for sourcing and recruiting plans. He reported cutting planning and research from three or four hours to 15 minutes. [Participant stories](https://aienablement.academy/?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=repository_readme)
+In a sourcing session, bring an open role. Turn the job description into a candidate profile and a Boolean search you can test against real results. [Talent sourcing session](https://aienablement.academy/impact-sessions/talent-sourcing?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=repository_readme)
 
 ## Build and measure a first workflow
 
@@ -35,7 +35,6 @@ Adam Kovacs and Klara Hermesz founded AI Enablement Academy. Adam built the Tale
 ## Open tools
 
 - [Agentic Marketplace](https://github.com/AI-Enablement-Academy/agentic-marketplace) for recruiting skills, AI assistant builders, and AI use-case discovery.
-- [Data Quality Studio](https://github.com/AI-Enablement-Academy/data-quality-studio) for data quality and readiness diagnostics.
 - [Classification Bench](https://github.com/AI-Enablement-Academy/classification-bench) for running and scoring repeatable classification experiments.
 
 ## Current details and bookings

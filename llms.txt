@@ -121,5 +121,4 @@ Participants work on their own tasks with live coaching. The Academy teaches AI-
 ## Open tools
 
 - [Agentic Marketplace](https://github.com/AI-Enablement-Academy/agentic-marketplace): Open agent skills for recruiting, assistant building, and AI use-case discovery.
-- [Data Quality Studio](https://github.com/AI-Enablement-Academy/data-quality-studio): Data quality and readiness diagnostics.
 - [Classification Bench](https://github.com/AI-Enablement-Academy/classification-bench): Classification experiments and offline scoring.
