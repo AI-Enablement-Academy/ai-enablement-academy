@@ -1,6 +1,8 @@
 # AI Enablement Academy
 
-AI Enablement Academy teaches practical AI skills to professionals and teams. We run hands-on cohort programs, short Impact Sessions, and enterprise engagements for organizations adopting AI. Participants work on their own backlog and build something they can use, such as a custom assistant, a team workflow, or a prototype. [Academy website](https://aienablement.academy/) · [How we teach](https://aienablement.academy/methodology)
+Stop tinkering with AI. Start building with it.
+
+Bring a task from your backlog. We'll help you build a workflow, a custom assistant, or a prototype that your team can use and maintain. AI Enablement Academy runs hands-on AI cohort programs, function-specific Impact Sessions, and enterprise AI enablement. [Academy website](https://aienablement.academy/?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=repository_readme) · [The build-first method](https://aienablement.academy/methodology?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=repository_readme)
 
 ## Find the right starting point
 
@@ -16,9 +18,11 @@ AI Enablement Academy teaches practical AI skills to professionals and teams. We
 
 Bring a task your team already needs to finish. We teach the method while you build with your team's tools, then review the result together. The work gives you something to use again and a way to judge whether it improved the task. [Build-first method and AI Capability Framework](docs/methodology.md)
 
+Logan Tunget built a tool for sourcing and recruiting plans. He reported cutting planning and research from three or four hours to 15 minutes. [Participant stories](https://aienablement.academy/?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=repository_readme)
+
 ## Who runs the Academy
 
-Adam Kovacs and Klara Hermesz founded AI Enablement Academy. Adam built the Talent Intelligence function at AWS. Klara built global learning programs at Meta and Uber. Both teach and coach in Academy programs. [Meet the founders](https://aienablement.academy/about) · [Program delivery](https://aienablement.academy/methodology)
+Adam Kovacs and Klara Hermesz founded AI Enablement Academy. Adam built the Talent Intelligence function at AWS. Klara built global learning programs at Meta and Uber. Both teach and coach in Academy programs. [Meet the founders](https://aienablement.academy/about?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=repository_readme) · [Program delivery](https://aienablement.academy/methodology?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=repository_readme)
 
 ## Open tools
 
@@ -28,6 +32,6 @@ Adam Kovacs and Klara Hermesz founded AI Enablement Academy. Adam built the Tale
 
 ## Current details and bookings
 
-Use the [program catalog](https://aienablement.academy/programs) and [pricing page](https://aienablement.academy/pricing) for current details. If you have a task in mind, [tell us what your team needs to do](https://aienablement.academy/contact?kind=lna).
+Use the [program catalog](https://aienablement.academy/programs?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=repository_readme) and [pricing page](https://aienablement.academy/pricing?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=repository_readme) for current details. If you have a task in mind, [tell us what your team needs to do](https://aienablement.academy/contact?kind=lna&utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=repository_readme).
 
-[Plain-text resource index](llms.txt) · [GitHub organization](https://github.com/AI-Enablement-Academy)
+[All public website pages](docs/website-index.md) · [Plain-text resource index](llms.txt) · [GitHub organization](https://github.com/AI-Enablement-Academy)
